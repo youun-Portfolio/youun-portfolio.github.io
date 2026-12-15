@@ -1,22 +1,46 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>포트폴리오</title>
-<style>
-  body { margin: 0; font-family: system-ui, -apple-system, "Malgun Gothic", sans-serif;
-         display: grid; place-items: center; min-height: 100vh;
-         background: #f7f7f5; color: #222; text-align: center; }
-  main { padding: 24px; }
-  h1 { font-size: 2rem; margin: 0 0 12px; }
-  p { margin: 0; color: #666; }
-</style>
+<title>YOUUN | Web Designer Portfolio</title>
+<meta name="description" content="웹디자이너 포트폴리오">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <h1>포트폴리오 준비 중</h1>
-    <p>곧 작업물을 공개할게요.</p>
-  </main>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="index.html">YOUUN<small>Web Designer</small></a>
+  <nav class="gnb" aria-label="메뉴"><a href="detail.html">상세페이지</a><a href="event.html">이벤트 시안</a><a href="cardnews.html">카드뉴스</a><a href="blogskin.html">블로그 스킨</a><a href="recruit.html">채용공고</a><a href="ai.html">AI 이미지</a><a href="uiux.html">UI/UX</a></nav>
+  <button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false"><span></span></button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Portfolio 2026</div>
+  <h1>Web Designer<br>YOUUN</h1>
+  <p id="siteIntro"></p>
+  <a class="cta" href="#works">작업 보러가기 ↓</a>
+</div></section>
+
+<section class="section" id="works"><div class="wrap">
+  <div class="section-title"><h2>Works</h2><span>카테고리를 선택해 주세요</span></div>
+  <div class="cat-grid" id="catGrid"></div>
+</div></section>
+
+<section class="section" id="about"><div class="wrap">
+  <div class="about">
+    <div><div class="section-title"><h2>About</h2></div><p id="siteAbout"></p></div>
+    <div><div class="section-title"><h2>Contact</h2></div>
+      <ul class="contact-list">
+        <li><span>Email</span><a id="siteMail" href="#"></a></li>
+        <li><span>Link</span><a id="siteBlog" href="#" target="_blank" rel="noopener"></a></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap"><span>© 2026 YOUUN. All rights reserved.</span><span>Web Designer Portfolio</span></div></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
